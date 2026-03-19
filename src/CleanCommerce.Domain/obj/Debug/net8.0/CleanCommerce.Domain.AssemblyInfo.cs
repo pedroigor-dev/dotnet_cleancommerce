@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CleanCommerce.Domain")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d004284968af1dba9cbd6183ff755b75559a8ce4")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+80dbfc1195733d8e3323fe6275f7f6fe6877a383")]
 [assembly: System.Reflection.AssemblyProductAttribute("CleanCommerce.Domain")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CleanCommerce.Domain")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
