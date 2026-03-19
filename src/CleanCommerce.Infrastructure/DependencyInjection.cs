@@ -26,8 +26,21 @@ public static class DependencyInjection
         services.AddScoped<ITokenService, TokenService>();
 
         var redisConnection = configuration.GetConnectionString("Redis")!;
-        services.AddSingleton<IConnectionMultiplexer>(_ => ConnectionMultiplexer.Connect(redisConnection));
-        services.AddStackExchangeRedisCache(options => options.Configuration = redisConnection);
+        services.AddSingleton<IConnectionMultiplexer>(_ =>
+        {
+            var config = ConfigurationOptions.Parse(redisConnection);
+            config.AbortOnConnectFail = false;
+            return ConnectionMultiplexer.Connect(config);
+        });
+        services.AddStackExchangeRedisCache(options =>
+        {
+            options.Configuration = redisConnection;
+            options.ConfigurationOptions = new ConfigurationOptions
+            {
+                AbortOnConnectFail = false,
+                EndPoints = { redisConnection }
+            };
+        });
         services.AddScoped<ICacheService, CacheService>();
 
         return services;
