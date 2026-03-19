@@ -16,10 +16,11 @@ public class Order : BaseEntity
 
     private Order() { }
 
-    public static Order Create(Guid userId, string shippingAddress, IEnumerable<OrderItem> items)
+    public static Order Create(Guid id, Guid userId, string shippingAddress, IEnumerable<OrderItem> items)
     {
         var order = new Order
         {
+            Id = id,
             UserId = userId,
             ShippingAddress = shippingAddress,
             Status = OrderStatus.Pending

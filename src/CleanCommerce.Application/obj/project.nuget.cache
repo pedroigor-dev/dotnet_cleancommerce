@@ -1,9 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "zrHplZMAVV0=",
+  "dgSpecHash": "689WAKk4cCI=",
   "success": true,
   "projectFilePath": "C:\\source\\dotnet_cleancommerce\\src\\CleanCommerce.Application\\CleanCommerce.Application.csproj",
   "expectedPackageFiles": [
+    "C:\\Users\\peuig\\.nuget\\packages\\bcrypt.net-next\\4.1.0\\bcrypt.net-next.4.1.0.nupkg.sha512",
     "C:\\Users\\peuig\\.nuget\\packages\\fluentvalidation\\12.1.1\\fluentvalidation.12.1.1.nupkg.sha512",
     "C:\\Users\\peuig\\.nuget\\packages\\fluentvalidation.dependencyinjectionextensions\\12.1.1\\fluentvalidation.dependencyinjectionextensions.12.1.1.nupkg.sha512",
     "C:\\Users\\peuig\\.nuget\\packages\\mediatr\\14.1.0\\mediatr.14.1.0.nupkg.sha512",
